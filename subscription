@@ -19,5 +19,6 @@ vless://b07af786-c4f0-0005-bda6-96d5d74e81df@91.206.169.31:2083?flow=xtls-rprx-v
 
 vless://c992c498-40f8-4a87-9a1c-9e94f9ea1c07@23.227.38.74:8443?type=ws&security=tls&fp=chrome&sni=rayAn09-KimCm71n-v1.RayAn-09.wORkers.DeV&path=%2F&pcs=4ECFE2546FDED03F5E652C1C83A5033F697E881286047F82BA307FA187FCFA4D#🇪🇺 Unknown
 vless://a36e5da7-4832-4dd1-9db4-2801fcaf0f77@23.227.38.74:2096?type=ws&security=tls&fp=chrome&sni=ltSxZP9c.eeft72lt9n.wORkers.DEV&path=%2F&pcs=74A2747E179BA93F8310D0D358DB3B4F34A7D422A969F432BAD2519A2EF61F0F#🇪🇺 Unknown
-vless://8bd6e3a8-c03c-4f4b-9f62-40cb410f9724@66.81.247.6:8443?type=ws&security=tls&fp=chrome&sni=LH11fgGdzb2LL5z.L4VZnHI97S.WoRKeRs.dev&path=%2F&pcs=4E2B743A0E51BE8BA97CFA50E0BA5AEFF03DA54B7D18F00EF7AA64B2B87BEECB#🇷🇺 Russia
-vless://8bd6e3a8-c03c-4f4b-9f62-40cb410f9724@66.81.247.250:8443?type=ws&security=tls&fp=chrome&sni=LH11fgGdzb2LL5z.L4VZnHI97S.WoRKeRs.dev&path=%2F&host=LH11fgGdzb2LL5z.L4VZnHI97S.WoRKeRs.dev&pcs=4E2B743A0E51BE8BA97CFA50E0BA5AEFF03DA54B7D18F00EF7AA64B2B87BEECB#🇷🇺 Russia
+
+vless://8ccfaee8-d991-4218-8062-63c7a13c45e4@141.193.213.21:2053?type=ws&security=tls&fp=chrome&sni=F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev&path=%2F&pcs=E85F0C8913ED6E4462C4CB2911E71A5A71096FBDB413A013854B034B9AC9A48A#🇷🇺 Russia
+vless://9c16b478-aa02-41a1-859f-872f6d1ccf1a@188.164.248.18:443?type=ws&security=tls&fp=firefox&sni=vs.yieti.top&path=%2Fproxyip%3Dapac.proxyip.yieti.top%2Cus.proxyip.yieti.top%3Fed%3D2560#🇷🇺 Russia

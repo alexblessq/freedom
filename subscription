@@ -3,7 +3,7 @@
 #profile-web-page-url: https://github.com/user-attachments/assets/5ebd97bc-352c-489d-8c4e-10ec13c87be0
 #support-url: https://t.me/alexblessq
 #subscription-userinfo: total=0; download=0; upload=1072668082176;
-#announce: 🔄 Updated: 16.12 🔄
+#announce: 🔄 Updated: 17.12 🔄
 
 happ://routing/onadd/eyJOYW1lIjoiUm9zY29tVlBOIFdoaXRlbGlzdCIsIkdsb2JhbFByb3h5IjoidHJ1ZSIsIlVzZUNodW5rRmlsZXMiOiJ0cnVlIiwiUmVtb3RlRG5zIjoiOC44LjguOCIsIkRvbWVzdGljRG5zIjoiNzcuODguOC44IiwiUmVtb3RlRE5TVHlwZSI6IkRvSCIsIlJlbW90ZUROU0RvbWFpbiI6Imh0dHBzOi8vOC44LjguOC9kbnMtcXVlcnkiLCJSZW1vdGVETlNJUCI6IjguOC44LjgiLCJEb21lc3RpY0ROU1R5cGUiOiJEb0giLCJEb21lc3RpY0ROU0RvbWFpbiI6Imh0dHBzOi8vNzcuODguOC44L2Rucy1xdWVyeSIsIkRvbWVzdGljRE5TSVAiOiI3Ny44OC44LjgiLCJHZW9pcHVybCI6Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9naC9oeWRyYXBvbmlxdWUvcm9zY29tdnBuLWdlb2lwQDIwMjYxMjEwMTgwMC9yZWxlYXNlL2dlb2lwLmRhdCIsIkdlb3NpdGV1cmwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvaHlkcmFwb25pcXVlL3Jvc2NvbXZwbi1nZW9zaXRlQDIwMjYxMjA1MDcxNy9yZWxlYXNlL2dlb3NpdGUuZGF0IiwiTGFzdFVwZGF0ZWQiOiIxNzk2OTI1Njc4IiwiRG5zSG9zdHMiOnsibGtmbDIubmFsb2cucnUiOiIyMTMuMjQuNjQuMTc1IiwibGtucGQubmFsb2cucnUiOiIyMTMuMjQuNjQuMTgxIn0sIlJvdXRlT3JkZXIiOiJibG9jay1wcm94eS1kaXJlY3QiLCJEaXJlY3RTaXRlcyI6WyJnZW9zaXRlOnByaXZhdGUiLCJnZW9zaXRlOndoaXRlbGlzdCJdLCJEaXJlY3RJcCI6WyJnZW9pcDpwcml2YXRlIiwiZ2VvaXA6d2hpdGVsaXN0Il0sIlByb3h5U2l0ZXMiOltdLCJQcm94eUlwIjpbXSwiQmxvY2tTaXRlcyI6WyJnZW9zaXRlOndpbi1zcHkiLCJnZW9zaXRlOnRvcnJlbnQiLCJnZW9zaXRlOmNhdGVnb3J5LWFkcyJdLCJCbG9ja0lwIjpbXSwiRG9tYWluU3RyYXRlZ3kiOiJJUElmTm9uTWF0Y2giLCJGYWtlRE5TIjoiZmFsc2UifQo=
 
@@ -20,4 +20,3 @@ vless://b07af786-c4f0-0005-bda6-96d5d74e81df@91.206.169.31:2083?flow=xtls-rprx-v
 vless://c992c498-40f8-4a87-9a1c-9e94f9ea1c07@23.227.38.74:8443?type=ws&security=tls&fp=chrome&sni=rayAn09-KimCm71n-v1.RayAn-09.wORkers.DeV&path=%2F&pcs=4ECFE2546FDED03F5E652C1C83A5033F697E881286047F82BA307FA187FCFA4D#🇪🇺 Random
 
 vless://8bd6e3a8-c03c-4f4b-9f62-40cb410f9724@66.81.247.6:8443?type=ws&security=tls&fp=chrome&sni=LH11fgGdzb2LL5z.L4VZnHI97S.WoRKeRs.dev&path=%2F#🇷🇺 Russia
-vless://af51de25-32ab-49d1-b3b1-8e22ae93b2a2@154.197.64.252:443?type=ws&security=tls&fp=unsafe&sni=worker3.yeliko7287.workers.dev&path=%2F6q9UJmS2CckAEFb1%3Fed%3D2560&ech=https%3A%2F%2Fdns.digitalsize.net%2Fdns-query&alpn=http/1.1#🇷🇺 Russia

@@ -3,7 +3,7 @@
 #profile-web-page-url: https://github.com/user-attachments/assets/5ebd97bc-352c-489d-8c4e-10ec13c87be0
 #support-url: https://t.me/alexblessq
 #subscription-userinfo: total=0; download=0; upload=1072668082176;
-#announce: 🔄 Updated: 17.12 🔄
+#announce: 🔄 Updated: 18.12 🔄
 
 happ://routing/onadd/eyJOYW1lIjoiUm9zY29tVlBOIFdoaXRlbGlzdCIsIkdsb2JhbFByb3h5IjoidHJ1ZSIsIlVzZUNodW5rRmlsZXMiOiJ0cnVlIiwiUmVtb3RlRG5zIjoiOC44LjguOCIsIkRvbWVzdGljRG5zIjoiNzcuODguOC44IiwiUmVtb3RlRE5TVHlwZSI6IkRvSCIsIlJlbW90ZUROU0RvbWFpbiI6Imh0dHBzOi8vOC44LjguOC9kbnMtcXVlcnkiLCJSZW1vdGVETlNJUCI6IjguOC44LjgiLCJEb21lc3RpY0ROU1R5cGUiOiJEb0giLCJEb21lc3RpY0ROU0RvbWFpbiI6Imh0dHBzOi8vNzcuODguOC44L2Rucy1xdWVyeSIsIkRvbWVzdGljRE5TSVAiOiI3Ny44OC44LjgiLCJHZW9pcHVybCI6Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9naC9oeWRyYXBvbmlxdWUvcm9zY29tdnBuLWdlb2lwQDIwMjYxMjEwMTgwMC9yZWxlYXNlL2dlb2lwLmRhdCIsIkdlb3NpdGV1cmwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvaHlkcmFwb25pcXVlL3Jvc2NvbXZwbi1nZW9zaXRlQDIwMjYxMjA1MDcxNy9yZWxlYXNlL2dlb3NpdGUuZGF0IiwiTGFzdFVwZGF0ZWQiOiIxNzk2OTI1Njc4IiwiRG5zSG9zdHMiOnsibGtmbDIubmFsb2cucnUiOiIyMTMuMjQuNjQuMTc1IiwibGtucGQubmFsb2cucnUiOiIyMTMuMjQuNjQuMTgxIn0sIlJvdXRlT3JkZXIiOiJibG9jay1wcm94eS1kaXJlY3QiLCJEaXJlY3RTaXRlcyI6WyJnZW9zaXRlOnByaXZhdGUiLCJnZW9zaXRlOndoaXRlbGlzdCJdLCJEaXJlY3RJcCI6WyJnZW9pcDpwcml2YXRlIiwiZ2VvaXA6d2hpdGVsaXN0Il0sIlByb3h5U2l0ZXMiOltdLCJQcm94eUlwIjpbXSwiQmxvY2tTaXRlcyI6WyJnZW9zaXRlOndpbi1zcHkiLCJnZW9zaXRlOnRvcnJlbnQiLCJnZW9zaXRlOmNhdGVnb3J5LWFkcyJdLCJCbG9ja0lwIjpbXSwiRG9tYWluU3RyYXRlZ3kiOiJJUElmTm9uTWF0Y2giLCJGYWtlRE5TIjoiZmFsc2UifQo=
 
@@ -22,6 +22,10 @@ vless://c992c498-40f8-4a87-9a1c-9e94f9ea1c07@23.227.38.74:8443?type=ws&security=
 vless://8bd6e3a8-c03c-4f4b-9f62-40cb410f9724@66.81.247.6:8443?type=ws&security=tls&fp=chrome&sni=LH11fgGdzb2LL5z.L4VZnHI97S.WoRKeRs.dev&path=%2F#🇷🇺 Russia
 vless://f06b7460-1371-4dfa-a37d-be983ae74827@198.202.211.1:2083?type=ws&security=tls&fp=chrome&sni=q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv&path=%2F&host=q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv&pcs=68F3CF31542BB9C842B27BF629D56F8E41461BD58CC5EF57CB9BF7CF35427128#🇷🇺 Russia
 
-vless://02dc2d46-ba7d-47fb-8fa7-4cdf011077ff@31.177.111.86:4175?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=amber-fox.packgauss.com&pbk=XiL09-wBLRwswPp6stlWFq79qcb1VNdmL3NZx_6EeHA&sid=dda64b470fe9d7a7#🇫🇷 France
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=edge&sni=pl6.starmy.store&pbk=Ut8OztSIXYWJeHXfSZd1Vq3wGrbvoGNJHH3ZLM-3DFU&sid=ee10d1c728c7fc29&spx=%2F#🇵🇱 Poland
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=edge&sni=pl3.starmy.store&pbk=WE7kIZxpi3CWIoVgY_YguXK33IuZvCmTOyHKSpWzBgY&sid=dd6f9be2b7dcb1a8&spx=%2F#🇵🇱 Poland
 
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@188.68.217.95:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=netakeh774.digritallol.com&pbk=ondxfJq8el09Mnt4RHj2mYKR2VHKsjFwRDAPdpaANiQ#🇳🇱 Netherlands
+vless://f68a81be-579b-485e-b5d4-f8c2dfa30a95@153.76.116.161:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=s3.burst.ru&pbk=83UCYTg_ACOg9YZ9cOYw44cVwI_M4lJeHeLygfUZ0xQ&sid=b852fd0bb89d5e7a#🇳🇱 Netherlands
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@5.35.44.167:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=nl6.nfnpx.online&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&spx=%2F#🇳🇱 Netherlands
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@212.118.55.76:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=nl7.nfnpx.online&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&spx=%2F#🇳🇱 Netherlands
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=nl6.nfnpx.online&pbk=6R0TLJAkg7iU6i8cZxhTlAh4XbcjN9bTId8pC9_pYSE&sid=deb082597de3b923&spx=%2F#🇳🇱 Netherlands

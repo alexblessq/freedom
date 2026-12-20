@@ -24,11 +24,3 @@ vless://f06b7460-1371-4dfa-a37d-be983ae74827@66.81.247.6:2083?type=ws&security=t
 vless://a36e5da7-4832-4dd1-9db4-2801fcaf0f77@66.81.247.250:2096?type=ws&security=tls&fp=chrome&sni=ltSxZP9c.eeft72lt9n.wORkers.DEV&path=%2F&host=ltSxZP9c.eeft72lt9n.wORkers.DEV&pcs=74A2747E179BA93F8310D0D358DB3B4F34A7D422A969F432BAD2519A2EF61F0F#🇷🇺 Russia
 vless://f06b7460-1371-4dfa-a37d-be983ae74827@198.202.211.1:2083?type=ws&security=tls&fp=chrome&sni=q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv&path=%2F&host=q27h5LVb4y.E6hg6rfynS.WoRkERS.dEv&pcs=68F3CF31542BB9C842B27BF629D56F8E41461BD58CC5EF57CB9BF7CF35427128#🇷🇺 Russia
 vless://b17a2a83-0f43-4167-8003-7d21d58182ae@141.193.213.21:8443?type=ws&security=tls&fp=chrome&sni=D2805q6Rfldkv.7iQqwi2y6G.WorkeRs.Dev&path=%2F&pcs=327A1345418A9AE71678E8F3805EF808F65F033AD7FA1B2D75AD1AE036D82AA1#🇷🇺 Russia
-
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=edge&sni=pl6.starmy.store&pbk=Ut8OztSIXYWJeHXfSZd1Vq3wGrbvoGNJHH3ZLM-3DFU&sid=ee10d1c728c7fc29&spx=%2F#🇵🇱 Poland
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=edge&sni=pl3.starmy.store&pbk=WE7kIZxpi3CWIoVgY_YguXK33IuZvCmTOyHKSpWzBgY&sid=dd6f9be2b7dcb1a8&spx=%2F#🇵🇱 Poland
-
-vless://f68a81be-579b-485e-b5d4-f8c2dfa30a95@153.76.116.161:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=s3.burst.ru&pbk=83UCYTg_ACOg9YZ9cOYw44cVwI_M4lJeHeLygfUZ0xQ&sid=b852fd0bb89d5e7a#🇳🇱 Netherlands
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@5.35.44.167:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=nl6.nfnpx.online&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&spx=%2F#🇳🇱 Netherlands
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@212.118.55.76:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=nl7.nfnpx.online&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&spx=%2F#🇳🇱 Netherlands
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.109.108.159:443?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=nl6.nfnpx.online&pbk=6R0TLJAkg7iU6i8cZxhTlAh4XbcjN9bTId8pC9_pYSE&sid=deb082597de3b923&spx=%2F#🇳🇱 Netherlands
